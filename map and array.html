@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+
+    </head>
+    <body>
+        <h3>add number10 to every item of the array</h3>
+        <p id="addnum">
+            
+        </p>
+        <script>
+            var numbers=[20,30,40,50,70];
+            function myfunction(num){
+                return num+10;
+
+            }
+            var newarray=numbers.map(myfunction);
+            document.getElementById("addnum").innerHTML=newarray;
+            
+        </script>
+    </body>
+</html>
